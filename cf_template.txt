@@ -1,0 +1,58 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+/* ===================== TYPEDEFS ===================== */
+using ll = long long;
+using pii = pair<int,int>;
+using pll = pair<ll,ll>;
+using vi = vector<int>;
+using vll = vector<ll>;
+
+/* ===================== MACROS ===================== */
+#define pb push_back
+#define ff first
+#define ss second
+#define all(x) (x).begin(), (x).end()
+#define sz(x) (int)(x).size()
+
+/* ===================== CONSTANTS ===================== */
+const ll INF = 1e18;
+const int MOD = 1e9 + 7;
+
+/* ===================== DEBUG (LOCAL) ===================== */
+#ifndef ONLINE_JUDGE
+#define debug(x) cerr << #x << " = " << x << endl;
+#else
+#define debug(x)
+#endif
+
+/* ===================== FAST IO ===================== */
+void fastIO() {
+    ios::sync_with_stdio(false);
+    cin.tie(NULL);
+}
+
+/* ===================== SOLVE ===================== */
+void solve() {
+    int n;
+    cin >> n;
+
+    vector<int> a(n);
+    for (int &x : a) cin >> x;
+
+    // example logic
+    sort(all(a));
+    cout << a[0] << "\n";
+}
+
+/* ===================== MAIN ===================== */
+int main() {
+    fastIO();
+
+    int t = 1;
+    cin >> t;
+    while (t--) {
+        solve();
+    }
+    return 0;
+}
