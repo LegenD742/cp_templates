@@ -40,9 +40,9 @@ void solve() {
     vector<int> a(n);
     for (int &x : a) cin >> x;
 
-    // example logic
-    sort(all(a));
-    cout << a[0] << "\n";
+    // Write your logic here 
+
+    
 }
 
 /* ===================== MAIN ===================== */
